@@ -1,6 +1,8 @@
-# GIGATRON
+# Al-Firdaws
 
-**Plateforme personnelle d'agents IA qui fonctionne sur mon propre ordinateur.**
+**Application de bureau Windows qui fait travailler une équipe d'agents IA sur mon propre ordinateur.**
+
+> 🚧 **En développement.** Le projet a commencé comme un tableau de bord web ; je le transforme en application de bureau.
 
 > 🔒 **Le code source est privé.** Ce dépôt est une simple présentation : il ne contient ni code, ni configuration, ni accès au système. Il n'existe pas de démonstration en ligne.
 
@@ -27,7 +29,7 @@ flowchart LR
 
 - **Recherche** : synthèses rédigées et classées dans une base de notes.
 - **Création** : sites vitrines, images et vidéos courtes.
-- **Suivi** : tableau de bord web pour lancer les tâches, suivre leur avancement et valider les actions.
+- **Suivi** : tableau de bord pour lancer les tâches, suivre leur avancement et valider les actions.
 - **Maîtrise des coûts** : choix du modèle d'IA par des règles fixes, avec des plafonds de dépense.
 
 ## Principes de conception
@@ -43,7 +45,7 @@ flowchart LR
 |---|---|
 | Serveur | Python, surtout avec la bibliothèque standard |
 | Données | SQLite |
-| Interface | Application web (HTML, CSS, JavaScript) |
+| Interface | HTML, CSS et JavaScript, en cours de passage en application de bureau Windows |
 | Qualité | Environ 500 tests automatisés |
 
 ## Réalisé avec l'aide de l'IA
