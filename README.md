@@ -2,6 +2,8 @@
 
 **Application de bureau Windows qui fait travailler une équipe d'agents IA sur mon propre ordinateur.**
 
+![Écran d'accueil d'Al-Firdaws : zone pour confier une tâche à l'équipe d'agents IA](captures/accueil.jpg)
+
 > 🚧 **En développement.** Le projet a commencé comme un tableau de bord web ; je le transforme en application de bureau.
 
 > 🔒 **Le code source est privé.** Ce dépôt est une simple présentation : il ne contient ni code, ni configuration, ni accès au système. Il n'existe pas de démonstration en ligne.
